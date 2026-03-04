@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* App */
+.contenedor {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* ComponenteDos */
+.lateral {
+  width: 20%;
+  background-color: #d8edd8;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+}
+
+.lateral p {
+  font-size: 14px;
+  color: #3a5a3a;
+}
+
+/* ComponenteUno */
+.principal {
+  flex: 1;
+  background-color: #c2dfc2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+}
+
+.fila-tarjetas {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.principal p {
+  font-size: 13px;
+  color: #3a5a3a;
+}
+
+/* ComponenteTres */
+.tarjeta {
+  background-color: white;
+  border-radius: 10px;
+  width: 220px;
+  overflow: hidden;
+}
+
+.tarjeta-arriba {
+  background-color: #eaf4ea;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #ccc;
+}
+
+.tarjeta-arriba p {
+  font-size: 13px;
+  text-align: center;
+  color: #3a5a3a;
+}
+
+.tarjeta-abajo {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tarjeta-abajo p {
+  font-size: 13px;
+  color: #3a5a3a;
+}
